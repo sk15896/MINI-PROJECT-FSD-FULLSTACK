@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "sriram k",
+      "email": "sk@example.com",
+      "password": "password123"
+    },
+    {
+      "id": 2,
+      "name": "sreeram k",
+      "email": "sk2@example.com",
+      "password": "password456"
+    }
+  ],
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Welcome to Our Blog",
+      "summary": "This is the first blog post on our platform."
+    },
+    {
+      "id": 2,
+      "title": "Getting Started with React",
+      "summary": "Learn the basics of React development."
+    }
+  ]
+}
